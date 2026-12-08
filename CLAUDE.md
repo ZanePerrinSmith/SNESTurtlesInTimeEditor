@@ -1,0 +1,4 @@
+- Never modify the original ROM or the emulator install; test on copies in the scratchpad.
+- Don't commit unless asked.
+- Verify ROM changes in an emulator (Mesen headless with Lua scripts) before calling them done, and say clearly what was only checked against code.
+- Record format findings in the README with addresses, as we did here ("How X is stored").
